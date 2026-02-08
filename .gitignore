@@ -1,0 +1,94 @@
+############################
+# OS / System
+############################
+.DS_Store
+.AppleDouble
+.LSOverride
+
+############################
+# Environment / Secrets
+############################
+.env
+.env.*
+*.env
+*.local
+
+############################
+# Security Keys / Certs
+############################
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+*.keystore
+
+############################
+# Logs & Temp Files
+############################
+*.log
+*.tmp
+*.swp
+*.swo
+
+############################
+# Maven / Java
+############################
+target/
+*.jar
+*.war
+*.ear
+
+# Maven Wrapper (keep scripts, ignore binary)
+.mvn/wrapper/maven-wrapper.jar
+
+############################
+# Spring Boot / Tools
+############################
+HELP.md
+
+############################
+# IDEs
+############################
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### VS Code ###
+.vscode/
+
+### STS / Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+
+############################
+# Docker
+############################
+docker-compose.override.yml
+
+############################
+# Allowlists (do NOT ignore)
+############################
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+Dockerfile
+docker-compose.yml
+
